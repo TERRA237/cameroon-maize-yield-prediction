@@ -50,16 +50,6 @@ Writes `output/farmer_advice_2025.csv` with one SMS per plot, for example:
 Plot P00001: expected 2.31 t/ha. Tip: Use certified improved seed / Utilisez des semences ameliorees certifiees (+71,200 XAF/ha).
 ```
 
-## How to Run
-
-```bash
-git clone https://github.com/TERRA237/cameroon-crop-yield-prediction.git
-cd cameroon-crop-yield-prediction
-pip install -r requirements.txt
-python src/make_data.py
-jupyter notebook notebooks/crop_yield_prediction.ipynb
-```
-
 ## About the Data
 
 The data is **simulated**: 3,000 plot records from 2022 to 2025. Zones, rainfall and yield levels follow public agronomic descriptions of Cameroon. Prices used in the return calculation are illustrative assumptions you can replace with local prices.
